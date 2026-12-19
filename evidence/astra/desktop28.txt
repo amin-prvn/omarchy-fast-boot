@@ -1,0 +1,50 @@
+GL752VW Desktop 28. Selected lines from owner report. No visual timing supplied.
+astra/times.log
+3.84 prompt
+5.46 submitted
+7.01 unlocked
+7.30 compositor-launch
+7.98 shell-launch
+9.39 released-1797319007432
+9.39 reveal-done
+9.39 auto-terminal-request
+9.39 shell-check-1
+9.41 compositor-replied
+9.42 ipc-bar-1797319007461
+9.42 shell-pending
+9.44 scanning-true-1797319007481
+9.45 begin-1797319007485
+9.45 batch-7-1797319007485
+9.46 drawn-true-1797319007496
+9.48 auto-terminal-open
+9.53 shell-check-2
+9.90 batch-return-1797319007943
+9.90 widgets-1797319007943
+10.12 services-1797319008161
+10.14 panels-1797319008176
+10.14 end-1797319008176
+10.17 scanning-false-1797319008210
+10.18 sync-widgets-1797319008216
+10.27 batch-10-1797319008313
+10.53 batch-return-1797319008568
+10.53 postbatch-HDMI-A-2-1797319008570
+10.54 postbatch-eDP-1-1797319008577
+10.54 ipc-ready-1797319008584
+10.55 shell-confirmed
+10.56 session-responsive
+35.48 terminal-request
+35.53 terminal-open
+astra/warm.log
+5.85 warm-done
+fpdt bootloader_load 6590727740
+fpdt exitbootservice_end 7104474749
+8.026421 pipe-B disable Hyprland
+8.046377 pipe-B enable Hyprland
+astra/shell-watch.log
+7.983 watch ticks/s=100
+9.488 pid=518 start=798 R 0 cpu=45 major=63
+9.538 pid=518 start=798 S __futex_wait cpu=47 major=66
+9.839 pid=518 start=798 R 0 cpu=49 major=68
+9.940 pid=518 start=798 S __futex_wait cpu=55 major=75
+10.291 pid=518 start=798 R 0 cpu=70 major=93
+10.491 pid=518 start=798 R 0 cpu=84 major=102

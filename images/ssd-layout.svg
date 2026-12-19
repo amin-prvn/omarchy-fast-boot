@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="250" viewBox="0 0 980 250">
+<rect width="980" height="250" fill="#ffffff"/>
+<text x="24.0" y="30.0" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#191919" text-anchor="start">The laptop's 128 GB SSD (119.2 GiB), before and after</text>
+<text x="24.0" y="69.0" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#191919" text-anchor="start">Before</text>
+<text x="24.0" y="86.0" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#666666" text-anchor="start">as installed, August 31</text>
+<rect x="200.00" y="56.00" width="10.75" height="28" rx="4.00" fill="#cfcfcf"/>
+<rect x="212.75" y="56.00" width="745.25" height="28" rx="4.00" fill="#8f8f8f"/>
+<text x="218.8" y="74.5" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#ffffff" text-anchor="start">117 GiB</text>
+<text x="24.0" y="129.0" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#191919" text-anchor="start">After</text>
+<text x="24.0" y="146.0" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#666666" text-anchor="start">December 14</text>
+<rect x="200.00" y="116.00" width="10.75" height="28" rx="4.00" fill="#cfcfcf"/>
+<rect x="212.75" y="116.00" width="540.58" height="28" rx="4.00" fill="#8f8f8f"/>
+<text x="218.8" y="134.5" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#ffffff" text-anchor="start">85 GiB</text>
+<rect x="755.34" y="116.00" width="10.75" height="28" rx="4.00" fill="#257de0"/>
+<rect x="768.09" y="116.00" width="74.51" height="28" rx="4.00" fill="#f47230"/>
+<text x="774.1" y="134.5" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#191919" text-anchor="start">12 GiB</text>
+<rect x="844.60" y="116.00" width="74.51" height="28" rx="4.00" fill="#00b894"/>
+<text x="850.6" y="134.5" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#191919" text-anchor="start">12 GiB</text>
+<rect x="921.11" y="116.00" width="36.89" height="28" rx="4.00" fill="#f2a600"/>
+<rect x="24.00" y="179.00" width="14.00" height="14" rx="4.00" fill="#cfcfcf"/>
+<text x="46.0" y="191.0" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#191919" text-anchor="start">Original boot partition (EFI) (2 GiB)</text>
+<rect x="344.00" y="179.00" width="14.00" height="14" rx="4.00" fill="#8f8f8f"/>
+<text x="366.0" y="191.0" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#191919" text-anchor="start">Original Omarchy, encrypted</text>
+<rect x="664.00" y="179.00" width="14.00" height="14" rx="4.00" fill="#257de0"/>
+<text x="686.0" y="191.0" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#191919" text-anchor="start">Test boot files (EFI) (2 GiB)</text>
+<rect x="24.00" y="205.00" width="14.00" height="14" rx="4.00" fill="#f47230"/>
+<text x="46.0" y="217.0" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#191919" text-anchor="start">Astra system image</text>
+<rect x="344.00" y="205.00" width="14.00" height="14" rx="4.00" fill="#00b894"/>
+<text x="366.0" y="217.0" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#191919" text-anchor="start">Desktop 31 system (not encrypted)</text>
+<rect x="664.00" y="205.00" width="14.00" height="14" rx="4.00" fill="#f2a600"/>
+<text x="686.0" y="217.0" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#191919" text-anchor="start">Desktop 31 private data (encrypted)</text>
+</svg>

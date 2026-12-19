@@ -1,0 +1,50 @@
+2026-12-15 GL752VW. Selected lines from the owner's Astra report.
+Observation: external monitor went dark again. No phone timing supplied.
+astra/times.log
+3.71 prompt
+5.46 submitted
+7.00 unlocked
+7.18 splash-released
+7.25 compositor-launch
+7.93 client
+7.94 shell-launch
+9.08 reveal-start
+9.38 reveal-done
+9.38 auto-terminal-request
+9.38 shell-check-1
+9.40 compositor-replied
+9.46 auto-terminal-open
+10.50 shell-pending
+10.60 shell-check-2
+10.76 shell-confirmed
+10.77 session-responsive
+astra/outputs.log
+astra-output 3.527 HDMI-A-2 graphics result=0 end=3.629
+astra-output 3.629 set id=137 crtc=86 1920x1200 clock=193250 result=0 end=3.645
+fpdt bootloader_load 6604539461
+fpdt exitbootservice_end 7117061424
+astra/handoff.log
+DEBUG from aquamarine ]: drm: eDP-1 adopts the picture on crtc 60 (1920x1080)
+DEBUG from aquamarine ]: drm: HDMI-A-2 adopts the picture on crtc 86 (1920x1200)
+astra/pipes.log
+7.06 pipe-trace-start
+7.987425 pipe-B disable Hyprland
+8.008207 pipe-B enable Hyprland
+12.06 pipe-trace-end
+astra/modeset.log
+7.01 drm-debug-start
+10.01 drm-debug-restored
+7.943749 [CRTC:86:pipe B] hw max bpp: 24, pipe bpp: 24, dithering: 0
+7.945556 [CRTC:86:pipe B] enable: yes [modeset]
+7.954386 [CRTC:86:pipe B] hw max bpp: 24, pipe bpp: 24, dithering: 0
+7.955339 [CRTC:86:pipe B] enable: yes [modeset]
+pipe-B-matches 4
+astra/desktop.log
+astra-display 7.557 HDMI-A-2 initial link-status=0
+astra-display 7.557 HDMI-A-2 initial Broadcast RGB=0
+astra-display 7.557 HDMI-A-2 initial Colorspace=0
+astra-display 7.557 HDMI-A-2 initial content type=1
+astra-display 7.557 HDMI-A-2 initial max bpc=12
+astra-display 7.939 HDMI-A-2 requested max bpc=12
+astra-display 7.939 HDMI-A-2 requested Colorspace=0
+astra-display 7.939 HDMI-A-2 requested content type=1

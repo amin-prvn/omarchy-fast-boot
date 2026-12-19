@@ -1,0 +1,59 @@
+GL752VW Desktop 27, selected lines from owner report. No visual timing supplied.
+astra/times.log
+3.77 prompt
+5.65 submitted
+7.17 unlocked
+7.42 compositor-launch
+8.10 shell-launch
+8.85 frame-eDP-1-1797318630882
+8.85 frame-HDMI-A-2-1797318630882
+9.08 scanning-false-1797318631118
+9.52 released-1797318631558
+9.52 reveal-done
+9.52 auto-terminal-request
+9.53 shell-check-1
+9.55 compositor-replied
+9.55 batch-4-1797318631587
+9.57 drawn-true-1797318631607
+9.61 auto-terminal-open
+10.00 batch-return-1797318632039
+10.01 begin-1797318632046
+10.01 batch-13-1797318632047
+10.32 batch-return-1797318632350
+10.32 widgets-1797318632350
+10.32 watcher-1797318632350
+10.32 scans-1797318632350
+10.55 services-1797318632582
+10.56 panels-1797318632596
+10.56 end-1797318632596
+10.58 scanning-true-1797318632609
+10.58 batch-0-1797318632612
+10.58 batch-return-1797318632612
+10.59 postbatch-eDP-1-1797318632628
+10.61 ipc-scan-1797318632646
+10.62 shell-pending
+10.73 shell-check-2
+10.75 postbatch-HDMI-A-2-1797318632786
+10.82 scanning-false-1797318632857
+10.83 sync-apis-1797318632860
+10.83 sync-services-1797318632860
+10.83 sync-panels-1797318632861
+10.83 sync-widgets-1797318632863
+10.90 ipc-ready-1797318632930
+10.90 shell-confirmed
+10.91 session-responsive
+16.54 terminal-request
+16.59 terminal-open
+fpdt bootloader_load 6638818687
+fpdt exitbootservice_end 7152013002
+8.149978 pipe-B disable Hyprland
+8.170728 pipe-B enable Hyprland
+astra/shell-watch.log
+8.109 watch ticks/s=100
+9.564 pid=528 start=810 R 0 cpu=41 major=58
+9.614 pid=528 start=810 S __futex_wait cpu=43 major=61
+9.965 pid=528 start=810 R 0 cpu=46 major=64
+10.015 pid=528 start=810 S __futex_wait cpu=50 major=64
+10.115 pid=528 start=810 R 0 cpu=56 major=86
+10.216 pid=528 start=810 S __futex_wait cpu=65 major=100
+10.266 pid=528 start=810 R 0 cpu=68 major=100

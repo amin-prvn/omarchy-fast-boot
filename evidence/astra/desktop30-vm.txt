@@ -1,0 +1,101 @@
+Desktop 30. Selected QEMU guest markers, December 15, 2026.
+EFI SHA-256 198196d970e9e7ff6ab0ef609e618ae379af7af0e092677c6bb5435c3a3c9729
+Functional checks only. Guest time has no relationship to GL752VW speed.
+Q35, TCG, software rendering, one virtio GPU and one headless output.
+Read-only OS image and verity tree, no physical disks, RAM home. No unlock.
+Guest service and probe timeouts extended. No network or audio session.
+
+bash proposals/astra-6.3/image/check.sh artifacts/astra/trial-vv1h3oaq shell 30
+Original QML fallback deadlines.
+ASTRA VERIFIED_SHELL bytes=90269
+15.32 warm-start
+36.92 shell-source-start
+37.31 shell-source-read
+37.31 warm-done
+57.01 shell-launch
+65.73 scanning-true-1797328794511
+68.34 scanning-false-1797328797116
+72.22 scanning-true-1797328800998
+72.58 watch-start-1797328801286
+73.86 scanning-false-1797328802618
+74.37 scanning-true-1797328803133
+76.90 scanning-false-1797328805684
+77.04 media-ready
+77.05 reveal-start
+77.51 released-1797328806283
+77.55 reveal-done
+77.56 auto-terminal-request
+77.87 begin-1797328806648
+77.88 widgets-1797328806661
+81.37 compositor-replied
+82.30 auto-terminal-open
+95.55 services-1797328824313
+96.25 panels-1797328825017
+96.33 postbatch-Virtual-1-1797328825098
+96.34 postbatch-HEADLESS-1-1797328825114
+96.75 batch-17-1797328825525
+98.36 drawn-true-1797328827129
+123.96 batch-return-1797328852738
+126.58 hosts-Virtual-1-17-1797328855360
+126.70 hosts-HEADLESS-1-17-1797328855479
+126.96 ipc-ready-1797328855719
+127.09 shell-confirmed
+151.67 ipc-ready-1797328880416
+151.79 shell-confirmed
+164.22 ipc-ready-1797328893002
+164.38 shell-confirmed
+174.27 ipc-ready-1797328903042
+174.41 shell-confirmed
+184.56 ipc-ready-1797328913330
+184.67 shell-confirmed
+188.87 session-responsive
+ASTRA VM_DONE
+PASS one watcher, 17 widget hosts on each virtual output, Foot, shell and session checks
+
+bash proposals/astra-6.3/image/check.sh artifacts/astra/trial-vv1h3oaq shell 30 fade
+Guest-only watcher and cover deadlines extended to 120 seconds.
+ASTRA VERIFIED_SHELL bytes=90269
+13.49 warm-start
+33.47 shell-source-start
+33.87 shell-source-read
+33.87 warm-done
+53.69 shell-launch
+62.85 scanning-true-1797328613079
+65.50 scanning-false-1797328615731
+69.04 scanning-true-1797328619264
+70.93 scanning-false-1797328621160
+72.82 media-ready
+72.82 watch-start-1797328623049
+72.84 reveal-start
+73.23 scanning-true-1797328623454
+73.38 released-1797328623598
+73.44 reveal-done
+73.44 auto-terminal-request
+73.72 begin-1797328623914
+73.75 widgets-1797328623926
+76.53 compositor-replied
+78.78 auto-terminal-open
+90.13 services-1797328640353
+90.78 panels-1797328640996
+90.95 postbatch-Virtual-1-1797328641179
+90.96 postbatch-HEADLESS-1-1797328641193
+91.20 batch-17-1797328641423
+92.12 drawn-true-1797328642329
+112.86 batch-return-1797328663079
+113.67 scanning-false-1797328663897
+115.21 hosts-Virtual-1-17-1797328665437
+115.77 hosts-HEADLESS-1-17-1797328665984
+115.90 ipc-ready-1797328666116
+116.00 shell-confirmed
+133.69 ipc-ready-1797328683919
+133.76 shell-confirmed
+141.05 ipc-ready-1797328691270
+141.10 shell-confirmed
+152.53 ipc-ready-1797328702739
+152.66 shell-confirmed
+159.89 ipc-ready-1797328710118
+159.93 shell-confirmed
+165.03 session-responsive
+ASTRA VM_DONE
+PASS watcher started at the fade and the subsequent scan finished
+PASS one watcher, 17 widget hosts on each virtual output, Foot, shell and session checks

@@ -1,0 +1,39 @@
+name: Measurement on your machine
+description: Share boot times after trying one of the changes on your own hardware.
+title: "Measurement: "
+labels: ["measurement"]
+body:
+  - type: textarea
+    id: hardware
+    attributes:
+      label: Hardware
+      description: CPU, graphics (Intel, AMD, NVIDIA, hybrid), disk type (SATA SSD, NVMe, HDD), laptop or desktop.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Omarchy version and channel
+      placeholder: 4.6.1 stable, or dev at commit …
+    validations:
+      required: true
+  - type: textarea
+    id: change
+    attributes:
+      label: What you changed
+      description: Which improvement from the README, and anything else that differs.
+    validations:
+      required: true
+  - type: textarea
+    id: times
+    attributes:
+      label: Before and after
+      description: Paste `systemd-analyze` output and any stopwatch times. Cold boots, at least two per side if you can.
+      render: text
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Notes
+      description: Anything odd you saw, or how you measured.

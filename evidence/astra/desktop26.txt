@@ -1,0 +1,51 @@
+2026-12-15 GL752VW. Selected lines from owner's report.
+Owner estimate: wallpaper ~16.5 s, terminal immediately, bar and second monitor ~1 s later.
+astra/times.log
+3.77 prompt
+5.60 submitted
+7.12 unlocked
+7.39 compositor-launch
+8.08 shell-launch
+8.68 panel-eDP-1-open-1797318086716
+8.68 panel-HDMI-A-2-open-1797318086719
+8.70 desktop-ready
+8.82 frame-eDP-1-1797318086858
+8.82 frame-HDMI-A-2-1797318086858
+8.87 desktop-ready
+9.05 cover-ready
+9.10 desktop-ready
+9.25 media-ready
+9.25 reveal-start
+9.49 released-1797318087523
+9.49 reveal-done
+9.49 auto-terminal-request
+9.49 shell-check-1
+9.51 compositor-replied
+9.54 drawn-true-1797318087577
+9.56 begin-1797318087594
+9.57 auto-terminal-open
+9.99 widgets-1797318088027
+9.99 watcher-1797318088027
+9.99 scans-1797318088027
+10.22 services-1797318088250
+10.23 panels-1797318088264
+10.23 end-1797318088264
+10.26 ipc-intro-1797318088292
+10.26 shell-pending
+10.37 shell-check-2
+10.85 ipc-ready-1797318088880
+10.85 shell-confirmed
+10.86 session-responsive
+astra/warm.log
+5.43 warm-done
+astra/outputs.log
+fpdt bootloader_load 6612049531
+fpdt exitbootservice_end 7124134347
+astra/pipes.log
+8.128397 pipe-B disable Hyprland
+8.148568 pipe-B enable Hyprland
+astra/shell-watch.log
+8.087 watch ticks/s=100
+9.592 pid=526 start=808 S __futex_wait cpu=45 major=61
+9.943 pid=526 start=808 R 0 cpu=47 major=63
+10.846 pid=526 start=808 R 0 cpu=100 major=102

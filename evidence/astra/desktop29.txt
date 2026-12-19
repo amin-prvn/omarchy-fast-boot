@@ -1,0 +1,153 @@
+GL752VW Desktop 29, December 15, 2026. Owner observations from power-on (seconds).
+16.19 wallpaper visible
+16.48 terminal visible
+17.32 bar fully loaded
+17.54 second monitor visible
+
+Owner report. Uptime markers and selected diagnostics. The supplied warm.log section ends at line 12.
+astra/times.log
+0.95 init
+0.99 intel-start
+2.48 modules-loaded
+2.48 partitions-ready
+2.49 verity-created
+2.49 verity-mounted
+2.49 intel-joined
+3.04 udev-trigger
+3.15 udev-settled
+3.15 devices-joined
+3.17 splash-start
+3.70 prompt
+5.27 submitted
+6.77 unlocked
+6.78 splash-terminating
+6.79 public-stopped
+6.85 home
+6.97 splash-dp-cache
+6.97 splash-released
+6.98 hyprland
+7.02 dbus-launch
+7.04 compositor-launch
+7.72 client
+7.73 shell-launch
+8.33 panel-eDP-1-open-1797319342374
+8.33 panel-HDMI-A-2-open-1797319342377
+8.35 desktop-ready
+8.36 sync-apis-1797319342407
+8.36 sync-services-1797319342408
+8.36 sync-panels-1797319342408
+8.36 sync-widgets-1797319342408
+8.39 sync-apis-1797319342434
+8.39 sync-services-1797319342434
+8.39 sync-panels-1797319342434
+8.39 sync-widgets-1797319342434
+8.39 sync-apis-1797319342436
+8.39 sync-services-1797319342436
+8.39 sync-panels-1797319342436
+8.39 sync-widgets-1797319342436
+8.39 scanning-true-1797319342437
+8.47 frame-eDP-1-1797319342518
+8.47 frame-HDMI-A-2-1797319342518
+8.48 desktop-ready
+8.48 scanning-false-1797319342525
+8.48 sync-apis-1797319342525
+8.57 sync-services-1797319342616
+8.57 sync-panels-1797319342616
+8.62 sync-widgets-1797319342669
+8.62 scanning-true-1797319342669
+8.67 cover-ready
+8.68 desktop-ready
+8.68 scanning-false-1797319342727
+8.68 sync-apis-1797319342727
+8.68 sync-services-1797319342727
+8.68 sync-panels-1797319342728
+8.68 sync-widgets-1797319342729
+8.83 media-ready
+8.83 reveal-start
+9.13 released-1797319343179
+9.13 reveal-done
+9.13 auto-terminal-request
+9.13 shell-check-1
+9.15 compositor-replied
+9.16 ipc-bar-1797319343210
+9.17 shell-pending
+9.19 begin-1797319343233
+9.19 batch-8-1797319343233
+9.21 auto-terminal-open
+9.22 drawn-true-1797319343271
+9.27 shell-check-2
+9.60 batch-return-1797319343646
+9.60 widgets-1797319343646
+9.60 watcher-1797319343646
+9.60 scans-1797319343646
+9.79 services-1797319343834
+9.80 panels-1797319343847
+9.80 end-1797319343847
+9.83 scanning-true-1797319343879
+9.94 batch-9-1797319343990
+10.17 batch-return-1797319344221
+10.18 postbatch-eDP-1-1797319344223
+10.18 postbatch-HDMI-A-2-1797319344223
+10.19 ipc-scan-1797319344235
+10.19 shell-pending
+10.30 shell-check-3
+10.30 scanning-false-1797319344349
+10.30 sync-apis-1797319344352
+10.31 sync-services-1797319344352
+10.31 sync-panels-1797319344353
+10.31 sync-widgets-1797319344357
+10.34 ipc-ready-1797319344391
+10.35 shell-confirmed
+10.36 session-responsive
+39.04 terminal-request
+39.10 terminal-open
+astra/warm.log
+3.05 warm-start
+3.05 config-start
+3.28 core-read
+3.42 config-ok
+3.47 mesa-read
+4.54 fonts-ready
+4.54 quickshell-start
+4.96 public-media-ready
+4.96 llvm-start
+5.37 llvm-read
+5.38 display-read
+5.39 shell-source-start
+astra/outputs.log
+fpdt bootloader_load 6643413887
+fpdt bootloader_launch 6808048901
+fpdt exitbootservice_start 7154602267
+fpdt exitbootservice_end 7156412600
+astra/handoff.log
+DEBUG from aquamarine ]: drm: eDP-1 adopts the picture on crtc 60 (1920x1080)
+DEBUG from aquamarine ]: drm: HDMI-A-2 adopts the picture on crtc 86 (1920x1200)
+astra/pipes.log
+6.83 pipe-trace-start
+7.776438 pipe-B disable Hyprland
+7.796809 pipe-B enable Hyprland
+11.83 pipe-trace-end
+astra/shell-watch.log
+7.735 watch ticks/s=100
+9.140 pid=520 start=773 S __futex_wait cpu=40 major=58
+9.190 pid=520 start=773 R 0 cpu=40 major=58
+9.240 pid=520 start=773 D filemap_fault cpu=43 major=76
+9.291 pid=520 start=773 R 0 cpu=47 major=80
+9.341 pid=520 start=773 S __futex_wait cpu=50 major=82
+9.541 pid=520 start=773 R 0 cpu=51 major=85
+9.642 pid=520 start=773 S __futex_wait cpu=57 major=91
+9.692 pid=520 start=773 R __futex_wait cpu=61 major=93
+9.742 pid=520 start=773 S __futex_wait cpu=61 major=93
+9.792 pid=520 start=773 R 0 cpu=64 major=93
+9.892 pid=520 start=773 S __futex_wait cpu=68 major=93
+9.993 pid=520 start=773 R 0 cpu=71 major=94
+10.093 pid=520 start=773 S __futex_wait cpu=78 major=102
+10.143 pid=520 start=773 R 0 cpu=83 major=102
+10.244 pid=520 start=773 S __futex_wait cpu=89 major=102
+10.294 pid=520 start=773 R 0 cpu=93 major=102
+astra/renderer.log
+Mesa Intel(R) HD Graphics 530 (SKL GT2)
+astra/ping.log
+ok
+omarchy/theme-set.log
+Theme retint failed: omarchy-theme-set-gnome omarchy-theme-set-browser

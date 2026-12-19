@@ -1,0 +1,123 @@
+GL752VW Desktop 30, December 16, 2026. Owner observations from power-on (seconds).
+10.21 ASUS logo disappeared
+10.87 splash visible
+13.83 Enter pressed (owner: about 3 s of typing this time, usually about 2 s)
+16.59 second monitor went dark
+17.80 wallpaper visible on laptop
+18.10 terminal visible
+18.96 bar fully loaded
+19.19 second monitor visible
+
+Owner report from `astra-report.py --shell`. Uptime markers. Full warm.log.
+astra/times.log
+1.01 init
+1.05 intel-start
+2.56 modules-loaded
+2.56 partitions-ready
+2.57 verity-created
+2.57 verity-mounted
+2.58 intel-joined
+3.13 udev-trigger
+3.25 udev-settled
+3.25 devices-joined
+3.26 splash-start
+3.79 prompt
+7.02 submitted
+8.51 unlocked
+8.52 splash-terminating
+8.53 public-stopped
+8.59 home
+8.71 splash-dp-cache
+8.71 splash-released
+8.73 hyprland
+8.76 dbus-launch
+8.78 compositor-launch
+9.45 client
+9.45 shell-launch
+10.06 panel-eDP-1-open-1797426751093
+10.06 panel-HDMI-A-2-open-1797426751096
+10.08 desktop-ready
+10.09 sync-apis-1797426751126
+10.10 sync-services-1797426751126
+10.10 sync-panels-1797426751126
+10.10 sync-widgets-1797426751126
+10.12 sync-apis-1797426751152
+10.12 sync-services-1797426751152
+10.12 sync-panels-1797426751152
+10.12 sync-widgets-1797426751152
+10.12 sync-apis-1797426751154
+10.12 sync-services-1797426751154
+10.12 sync-panels-1797426751154
+10.12 sync-widgets-1797426751154
+10.12 scanning-true-1797426751155
+10.20 frame-eDP-1-1797426751234
+10.20 frame-HDMI-A-2-1797426751234
+10.21 desktop-ready
+10.21 scanning-false-1797426751241
+10.21 sync-apis-1797426751242
+10.30 sync-services-1797426751334
+10.30 sync-panels-1797426751334
+10.36 sync-widgets-1797426751388
+10.36 scanning-true-1797426751388
+10.40 cover-ready
+10.41 desktop-ready
+10.41 scanning-false-1797426751442
+10.41 sync-apis-1797426751442
+10.41 sync-services-1797426751442
+10.41 sync-panels-1797426751442
+10.41 sync-widgets-1797426751443
+10.56 media-ready
+10.56 watch-start-1797426751591
+10.56 reveal-start
+10.63 scanning-true-1797426751660
+10.65 desktop-ready
+10.65 scanning-false-1797426751680
+10.65 sync-apis-1797426751680
+10.65 sync-services-1797426751680
+10.65 sync-panels-1797426751680
+10.65 sync-widgets-1797426751681
+10.87 released-1797426751905
+10.87 reveal-done
+10.87 auto-terminal-request
+10.88 shell-check-1
+10.90 compositor-replied
+10.90 ipc-bar-1797426751933
+10.90 shell-pending
+10.93 begin-1797426751957
+10.93 batch-8-1797426751958
+10.96 auto-terminal-open
+10.97 drawn-true-1797426752000
+11.01 shell-check-2
+11.33 batch-return-1797426752365
+11.33 widgets-1797426752365
+11.33 watcher-1797426752365
+11.33 scans-1797426752365
+11.53 services-1797426752557
+11.54 panels-1797426752570
+11.54 end-1797426752570
+11.68 batch-9-1797426752713
+11.90 batch-return-1797426752928
+11.91 postbatch-eDP-1-1797426752944
+11.91 hosts-eDP-1-17-1797426752944
+11.91 postbatch-HDMI-A-2-1797426752944
+11.91 hosts-HDMI-A-2-17-1797426752944
+11.93 ipc-ready-1797426752955
+11.93 shell-confirmed
+11.94 session-responsive
+21.63 terminal-request
+21.71 terminal-open
+astra/warm.log
+3.13 warm-start
+3.13 config-start
+3.36 core-read
+3.52 config-ok
+3.56 mesa-read
+4.72 fonts-ready
+4.72 quickshell-start
+5.10 public-media-ready
+5.10 llvm-start
+5.50 llvm-read
+5.51 display-read
+5.51 shell-source-start
+5.61 shell-source-read
+5.61 warm-done
